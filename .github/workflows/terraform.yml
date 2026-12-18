@@ -54,6 +54,9 @@ jobs:
         run: terraform validate
 
       - name: Terraform Plan
+        env:
+          TF_VAR_budget_notification_email: ${{ vars.TF_VAR_BUDGET_NOTIFICATION_EMAIL }}
+          TF_VAR_cluster_endpoint_public_access_cidrs: ${{ vars.TF_VAR_CLUSTER_ENDPOINT_PUBLIC_ACCESS_CIDRS }}
         run: terraform plan -input=false -no-color > plan.txt 2>&1
 
       - name: Comment Terraform Plan on PR
@@ -116,4 +119,7 @@ jobs:
         run: terraform init -input=false
 
       - name: Terraform Apply
+        env: 
+          TF_VAR_budget_notification_email: ${{ vars.TF_VAR_BUDGET_NOTIFICATION_EMAIL }}
+          TF_VAR_cluster_endpoint_public_access_cidrs: ${{ vars.TF_VAR_CLUSTER_ENDPOINT_PUBLIC_ACCESS_CIDRS }}
         run: terraform apply -auto-approve -input=false
