@@ -1,0 +1,27 @@
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+!terraform/.terraform.lock.hcl
+terraform/emulator_override.tf.disabled
+terraform/tfplan
+
+
+# Local emulator
+emulator_override.tf
+emulator.tfstate*
+.terraform-emulator/
+
+# Sensitive local configuration
+*.tfvars
+!terraform/emulator.tfvars
+*.pem
+.env
+.env.*
+
+.vscode
+
+# macOS
+.DS_Store
+evidence/real-aws-plan.txt

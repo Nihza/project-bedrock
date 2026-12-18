@@ -1,0 +1,7 @@
+grafana:
+  livenessProbe:
+    initialDelaySeconds: 120
+
+  resources:
+    limits:
+      memory: 512Mi

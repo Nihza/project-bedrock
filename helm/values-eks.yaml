@@ -1,0 +1,31 @@
+# AWS EKS deployment overrides
+
+images:
+  repository: ""
+  tag: "v0.10.7"
+
+serviceAccounts:
+  create: true
+
+networkPolicies:
+  create: false
+
+sidecars:
+  create: false
+
+authorizationPolicies:
+  create: false
+
+frontend:
+  create: true
+  externalService: false
+  platform: aws
+  virtualService:
+    create: false
+
+cartDatabase:
+  type: redis
+  inClusterRedis:
+    create: false
+  externalRedisTlsOrigination:
+    enable: false

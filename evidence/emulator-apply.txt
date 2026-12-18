@@ -1,0 +1,98 @@
+data.aws_availability_zones.available: Reading...
+data.aws_iam_policy_document.eks_cluster_assume_role: Reading...
+data.aws_iam_policy_document.eks_node_assume_role: Reading...
+data.aws_iam_policy_document.lbc_assume_role: Reading...
+aws_secretsmanager_secret.redis: Refreshing state... [id=arn:aws:secretsmanager:us-east-1:000000000000:secret:project-bedrock/cart-redis-fv6l6O]
+aws_iam_policy.lbc: Refreshing state... [id=arn:aws:iam::000000000000:policy/bedrock-lbc-policy]
+aws_iam_openid_connect_provider.github: Refreshing state... [id=arn:aws:iam::000000000000:oidc-provider/token.actions.githubusercontent.com]
+aws_vpc.main: Refreshing state... [id=vpc-00000000000000089]
+aws_iam_user.developer: Refreshing state... [id=bedrock-dev-view]
+aws_eip.nat: Refreshing state... [id=eipalloc-00000000000000091]
+data.aws_iam_policy_document.lbc_assume_role: Read complete after 0s [id=819195744]
+data.aws_iam_policy_document.eks_cluster_assume_role: Read complete after 0s [id=3552664922]
+data.aws_iam_policy_document.eks_node_assume_role: Read complete after 0s [id=2851119427]
+aws_ecr_repository.services["currencyservice"]: Refreshing state... [id=project-bedrock/currencyservice]
+aws_ecr_repository.services["loadgenerator"]: Refreshing state... [id=project-bedrock/loadgenerator]
+aws_ecr_repository.services["frontend"]: Refreshing state... [id=project-bedrock/frontend]
+aws_ecr_repository.services["adservice"]: Refreshing state... [id=project-bedrock/adservice]
+aws_ecr_repository.services["productcatalogservice"]: Refreshing state... [id=project-bedrock/productcatalogservice]
+data.aws_availability_zones.available: Read complete after 0s [id=us-east-1]
+aws_ecr_repository.services["shippingservice"]: Refreshing state... [id=project-bedrock/shippingservice]
+aws_ecr_repository.services["cartservice"]: Refreshing state... [id=project-bedrock/cartservice]
+aws_ecr_repository.services["emailservice"]: Refreshing state... [id=project-bedrock/emailservice]
+aws_ecr_repository.services["paymentservice"]: Refreshing state... [id=project-bedrock/paymentservice]
+aws_iam_role.eks_cluster: Refreshing state... [id=project-bedrock-eks-cluster-role]
+aws_ecr_repository.services["checkoutservice"]: Refreshing state... [id=project-bedrock/checkoutservice]
+aws_ecr_repository.services["recommendationservice"]: Refreshing state... [id=project-bedrock/recommendationservice]
+aws_iam_role.eks_node: Refreshing state... [id=project-bedrock-eks-node-role]
+data.aws_iam_policy_document.github_actions_assume_role: Reading...
+aws_iam_role.lbc: Refreshing state... [id=bedrock-lbc]
+data.aws_iam_policy_document.github_actions_assume_role: Read complete after 0s [id=1700310515]
+aws_iam_user_policy_attachment.developer_readonly: Refreshing state... [id=bedrock-dev-view/arn:aws:iam::aws:policy/ReadOnlyAccess]
+aws_iam_role.github_actions: Refreshing state... [id=bedrock-github-actions]
+aws_security_group.eks_nodes: Refreshing state... [id=sg-00000000000000095]
+aws_internet_gateway.main: Refreshing state... [id=igw-00000000000000094]
+aws_subnet.private[1]: Refreshing state... [id=subnet-00000000000000092]
+aws_subnet.private[0]: Refreshing state... [id=subnet-00000000000000099]
+aws_security_group.redis: Refreshing state... [id=sg-00000000000000097]
+aws_subnet.public[0]: Refreshing state... [id=subnet-0000000000000009b]
+aws_iam_role_policy_attachment.eks_worker_cni: Refreshing state... [id=project-bedrock-eks-node-role/arn:aws:iam::aws:policy/AmazonEKS_CNI_Policy]
+aws_iam_role_policy_attachment.eks_worker_ecr: Refreshing state... [id=project-bedrock-eks-node-role/arn:aws:iam::aws:policy/AmazonEC2ContainerRegistryReadOnly]
+aws_subnet.public[1]: Refreshing state... [id=subnet-0000000000000009d]
+aws_iam_role_policy_attachment.eks_worker_node: Refreshing state... [id=project-bedrock-eks-node-role/arn:aws:iam::aws:policy/AmazonEKSWorkerNodePolicy]
+aws_iam_role_policy_attachment.eks_cluster_policy: Refreshing state... [id=project-bedrock-eks-cluster-role/arn:aws:iam::aws:policy/AmazonEKSClusterPolicy]
+aws_ecr_lifecycle_policy.services["loadgenerator"]: Refreshing state... [id=project-bedrock/loadgenerator]
+aws_ecr_lifecycle_policy.services["emailservice"]: Refreshing state... [id=project-bedrock/emailservice]
+aws_ecr_lifecycle_policy.services["recommendationservice"]: Refreshing state... [id=project-bedrock/recommendationservice]
+aws_ecr_lifecycle_policy.services["frontend"]: Refreshing state... [id=project-bedrock/frontend]
+aws_ecr_lifecycle_policy.services["shippingservice"]: Refreshing state... [id=project-bedrock/shippingservice]
+aws_ecr_lifecycle_policy.services["paymentservice"]: Refreshing state... [id=project-bedrock/paymentservice]
+aws_ecr_lifecycle_policy.services["checkoutservice"]: Refreshing state... [id=project-bedrock/checkoutservice]
+aws_ecr_lifecycle_policy.services["adservice"]: Refreshing state... [id=project-bedrock/adservice]
+aws_ecr_lifecycle_policy.services["cartservice"]: Refreshing state... [id=project-bedrock/cartservice]
+aws_ecr_lifecycle_policy.services["productcatalogservice"]: Refreshing state... [id=project-bedrock/productcatalogservice]
+aws_iam_role_policy_attachment.lbc: Refreshing state... [id=bedrock-lbc/arn:aws:iam::000000000000:policy/bedrock-lbc-policy]
+aws_ecr_lifecycle_policy.services["currencyservice"]: Refreshing state... [id=project-bedrock/currencyservice]
+aws_vpc_security_group_ingress_rule.eks_nodes_from_self: Refreshing state... [id=sgr-000000000000000a4]
+aws_vpc_security_group_egress_rule.eks_nodes_all_outbound: Refreshing state... [id=sgr-000000000000000a2]
+aws_route_table.public: Refreshing state... [id=rtb-0000000000000009f]
+aws_iam_role_policy_attachment.github_actions_admin: Refreshing state... [id=bedrock-github-actions/arn:aws:iam::aws:policy/AdministratorAccess]
+aws_vpc_security_group_ingress_rule.redis: Refreshing state... [id=sgr-000000000000000a3]
+aws_nat_gateway.main: Refreshing state... [id=nat-000000000000000b9]
+aws_elasticache_subnet_group.redis: Refreshing state... [id=bedrock-cache-subnets]
+aws_eks_cluster.main: Refreshing state... [id=project-bedrock-cluster]
+aws_route_table_association.public[1]: Refreshing state... [id=rtbassoc-000000000000000b6]
+aws_route_table_association.public[0]: Refreshing state... [id=rtbassoc-000000000000000b7]
+aws_route_table.private: Refreshing state... [id=rtb-000000000000000bb]
+aws_elasticache_cluster.redis: Refreshing state... [id=bedrock-cart-redis]
+aws_route_table_association.private[0]: Refreshing state... [id=rtbassoc-000000000000000bd]
+aws_route_table_association.private[1]: Refreshing state... [id=rtbassoc-000000000000000bc]
+aws_eks_access_entry.developer: Refreshing state... [id=project-bedrock-cluster:arn:aws:iam::000000000000:user/bedrock-dev-view]
+aws_vpc_security_group_ingress_rule.eks_nodes_from_cluster: Refreshing state... [id=sgr-000000000000000a7]
+aws_eks_addon.main["vpc-cni"]: Refreshing state... [id=project-bedrock-cluster:vpc-cni]
+aws_eks_access_entry.github_actions: Refreshing state... [id=project-bedrock-cluster:arn:aws:iam::000000000000:role/bedrock-github-actions]
+aws_eks_addon.main["coredns"]: Refreshing state... [id=project-bedrock-cluster:coredns]
+aws_eks_addon.main["eks-pod-identity-agent"]: Refreshing state... [id=project-bedrock-cluster:eks-pod-identity-agent]
+aws_launch_template.eks_nodes: Refreshing state... [id=lt-000000000000000a8]
+aws_eks_addon.main["kube-proxy"]: Refreshing state... [id=project-bedrock-cluster:kube-proxy]
+aws_secretsmanager_secret_version.redis: Refreshing state... [id=arn:aws:secretsmanager:us-east-1:000000000000:secret:project-bedrock/cart-redis-fv6l6O|terraform-K5eZMIuDTzY2VC5vcuO8ljKgH4]
+aws_eks_pod_identity_association.lbc: Refreshing state... [id=a-58vuafeghl38zhsy3]
+aws_eks_node_group.main: Refreshing state... [id=project-bedrock-cluster:bedrock-nodes]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
+
+Apply complete! Resources: 0 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+cluster_endpoint = "https://127.0.0.1:36835"
+cluster_name = "project-bedrock-cluster"
+ecr_repository_prefix = "000000000000.dkr.ecr.us-east-1.localhost:34197/project-bedrock"
+github_actions_role_arn = "arn:aws:iam::000000000000:role/bedrock-github-actions"
+redis_endpoint = "127.0.131.11"
+redis_secret_name = "project-bedrock/cart-redis"
+region = "us-east-1"
+vpc_id = "vpc-00000000000000089"
